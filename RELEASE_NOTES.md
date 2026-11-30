@@ -1,5 +1,8 @@
 # Hirify Analytics Release Notes
 
+## v1.0.54 (November 2026)
+* **Dependency Updates:** Updated Android Gradle Plugin (AGP) to `9.5.3`, Ktor to `3.6.2`, and Android Compose BOM to `2026.11.01`.
+
 ## v1.0.53 (November 2026)
 * **Configurable Chart Period:** Added the ability to choose the chart display range (Last 2 Months, 3 Months, 6 Months, 1 Year, or All Time) via a dropdown in Settings and quick-switch chips directly above the chart.
 * **Dynamic Chart Rescaling:** The Y-axis max scale now recalculates automatically based only on data within the selected time window, enhancing trend readability without distortion from historical outliers.
