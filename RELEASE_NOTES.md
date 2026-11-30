@@ -1,5 +1,8 @@
 # Hirify Analytics Release Notes
 
+## v1.0.55 (November 2026)
+* **Android Build Fix:** Updated Android `compileSdk` to `37.1` (`minorApiLevel = 1`) across `app-android`, `core`, and `ui` to satisfy Compose `1.13.0` (BOM `2026.11.01`) AAR metadata requirements.
+
 ## v1.0.54 (November 2026)
 * **Dependency Updates:** Updated Android Gradle Plugin (AGP) to `9.5.3`, Ktor to `3.6.2`, and Android Compose BOM to `2026.11.01`.
 
