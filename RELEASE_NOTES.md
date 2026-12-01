@@ -1,5 +1,9 @@
 # Hirify Analytics Release Notes
 
+## v1.0.57 (December 2026)
+* **CI & Release Reliability:** Added a Gradle init script (`.github/gradle/00-maven-central-mirror.init.gradle`) to route Maven Central requests through Google's public Maven Central mirror first (with `repo.maven.apache.org` as fallback) across Android, Desktop, and Web GitHub Actions jobs to avoid shared-IP 403/429 blocks and transient failures.
+* **Workflow Diagnostics & Matrix Handling:** Enabled `fail-fast: false` for desktop matrix builds in CI and Release workflows, and added `--stacktrace` to Android and Desktop release Gradle tasks for clearer build error reporting.
+
 ## v1.0.56 (December 2026)
 * **Google Gemini Model Migration:** Replaced the deprecated `gemini-2.5-flash` and older `gemini-3.8-flash` presets with `gemini-4-hydrogen` (`Google Gemini 4 Hydrogen`) in AI settings and the Google Speech connection test. Settings saved with legacy Gemini presets (`gemini-2.5-flash`, `gemini-3.8-flash`, `gemini-3.1-flash-lite`) are migrated automatically on load while keeping API keys intact.
 * **Gemini 4 API Compatibility:** Updated `GoogleClient` to use the `v1beta` endpoint, send `thinkingConfig.thinkingLevel = "LOW"` for Gemini 4 models, omit the deprecated `temperature` parameter on `gemini-4-*` requests, and skip `thought` parts when extracting response text.
