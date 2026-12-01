@@ -11,7 +11,8 @@ class GoogleClient : BaseAiClient() {
         val apiKey = config.getApiKeyForProvider()
         require(apiKey.isNotBlank()) { "Google API key is required. Please configure it in the AI Settings menu." }
         
-        val baseUrl = config.baseUrl.ifBlank { "https://generativelanguage.googleapis.com/v1" }
+        val isGemini4 = config.model.startsWith("gemini-4")
+        val baseUrl = config.baseUrl.ifBlank { "https://generativelanguage.googleapis.com/v1beta" }
         val url = "$baseUrl/models/${config.model}:generateContent?key=$apiKey"
         
         val requestBody = buildJsonObject {
@@ -25,8 +26,15 @@ class GoogleClient : BaseAiClient() {
                 }
             }
             putJsonObject("generationConfig") {
-                put("temperature", config.temperature)
+                if (!isGemini4) {
+                    put("temperature", config.temperature)
+                }
                 put("maxOutputTokens", config.maxTokens)
+                if (isGemini4) {
+                    putJsonObject("thinkingConfig") {
+                        put("thinkingLevel", "LOW")
+                    }
+                }
             }
             // Add safety settings to avoid false blocks
             // for genealogical content (names, dates, family relationships)
@@ -76,11 +84,17 @@ class GoogleClient : BaseAiClient() {
             error("No candidates in Google Gemini response. Full response: $responseText")
         }
         
-        val firstPart = firstCandidate.jsonObject["content"]?.jsonObject
-            ?.get("parts")?.jsonArray?.firstOrNull()
+        val parts = firstCandidate.jsonObject["content"]?.jsonObject
+            ?.get("parts")?.jsonArray
             ?: error("No parts in Google Gemini response")
-        
-        return firstPart.jsonObject["text"]?.jsonPrimitive?.content
+
+        val textPart = parts.firstOrNull { part ->
+            val obj = part.jsonObject
+            obj["thought"]?.jsonPrimitive?.booleanOrNull != true && obj["text"] != null
+        } ?: parts.firstOrNull()
+            ?: error("No parts in Google Gemini response")
+
+        return textPart.jsonObject["text"]?.jsonPrimitive?.content
             ?: error("No text in Google Gemini response")
     }
 }
