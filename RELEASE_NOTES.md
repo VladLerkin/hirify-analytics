@@ -1,5 +1,8 @@
 # Hirify Analytics Release Notes
 
+## v1.0.60 (December 2026)
+* **Android Update UX & Play Protect Compatibility:** Removed `REQUEST_INSTALL_PACKAGES` and `FileProvider` from the Android app to avoid Play Protect warnings on sideloaded APKs. Android update checking, top-bar badge, and release notes dialog remain intact, while tapping "Download in browser" now opens the `.apk` download link in the system browser.
+
 ## v1.0.59 (December 2026)
 * **In-App Updates:** Added automatic and manual update checking against GitHub Releases (`AppUpdateManager`), with platform installers for macOS (`.dmg`), Windows (`.msi`), Linux (`.deb`), and Android (`.apk` via `FileProvider` and `REQUEST_INSTALL_PACKAGES`). Includes a top-bar update chip, a "Check for updates" button in the About screen, a localized (RU/EN) update dialog with download progress and release notes, and unit tests.
 * **Documentation:** Restructured `README.md` into separate **Quick Start (For Users)** (covering Hirify API key and optional AI/voice setup) and **Building from Source (For Developers)** sections with collapsible troubleshooting blocks.
