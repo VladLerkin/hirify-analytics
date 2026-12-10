@@ -1,5 +1,8 @@
 # Hirify Analytics Release Notes
 
+## v1.0.58 (December 2026)
+* **Dependency Updates:** Updated Kotlin to `2.5.0`, Compose Multiplatform to `1.13.0`, and Android Compose BOM to `2026.12.00`.
+
 ## v1.0.57 (December 2026)
 * **CI & Release Reliability:** Added a Gradle init script (`.github/gradle/00-maven-central-mirror.init.gradle`) to route Maven Central requests through Google's public Maven Central mirror first (with `repo.maven.apache.org` as fallback) across Android, Desktop, and Web GitHub Actions jobs to avoid shared-IP 403/429 blocks and transient failures.
 * **Workflow Diagnostics & Matrix Handling:** Enabled `fail-fast: false` for desktop matrix builds in CI and Release workflows, and added `--stacktrace` to Android and Desktop release Gradle tasks for clearer build error reporting.
