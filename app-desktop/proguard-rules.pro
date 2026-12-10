@@ -23,6 +23,7 @@
 
 # Models
 -keep class hirify.analytics.core.model.** { *; }
+-keep class hirify.analytics.core.update.** { *; }
 
 # Fix for Java 25 / ProGuard issues
 -dontwarn **

@@ -40,6 +40,7 @@
 
 # Keep models in core package to avoid serialization issues
 -keep class hirify.analytics.core.model.** { *; }
+-keep class hirify.analytics.core.update.** { *; }
 
 # Compose
 -keep class androidx.compose.runtime.** { *; }

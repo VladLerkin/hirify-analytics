@@ -14,9 +14,11 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
+import hirify.analytics.android.update.AndroidAppUpdateInstaller
 import hirify.analytics.core.ai.AiSettingsStorage
 import hirify.analytics.core.di.initKoin
 import hirify.analytics.core.di.platformModule
+import hirify.analytics.core.update.AppUpdateManager
 import hirify.analytics.ui.App
 import hirify.analytics.ui.PermissionRationaleDialog
 import hirify.analytics.ui.di.uiModule
@@ -74,8 +76,10 @@ class MainActivity : ComponentActivity() {
             systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
         }
         
+        val updateManager = AppUpdateManager(AndroidAppUpdateInstaller(applicationContext))
+
         setContent {
-            App()
+            App(updateManager = updateManager)
             
             if (showPermissionDialog) {
                 PermissionRationaleDialog(

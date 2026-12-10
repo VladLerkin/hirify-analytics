@@ -1,5 +1,9 @@
 # Hirify Analytics Release Notes
 
+## v1.0.59 (December 2026)
+* **In-App Updates:** Added automatic and manual update checking against GitHub Releases (`AppUpdateManager`), with platform installers for macOS (`.dmg`), Windows (`.msi`), Linux (`.deb`), and Android (`.apk` via `FileProvider` and `REQUEST_INSTALL_PACKAGES`). Includes a top-bar update chip, a "Check for updates" button in the About screen, a localized (RU/EN) update dialog with download progress and release notes, and unit tests.
+* **Documentation:** Restructured `README.md` into separate **Quick Start (For Users)** (covering Hirify API key and optional AI/voice setup) and **Building from Source (For Developers)** sections with collapsible troubleshooting blocks.
+
 ## v1.0.58 (December 2026)
 * **Dependency Updates:** Updated Kotlin to `2.5.0`, Compose Multiplatform to `1.13.0`, and Android Compose BOM to `2026.12.00`.
 

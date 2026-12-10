@@ -77,6 +77,7 @@ fun MainScreen() {
                         }
                     },
                     actions = {
+                        AppUpdateChip()
                         if (isProcessing) {
                             CircularProgressIndicator(modifier = Modifier.size(24.dp))
                         } else {

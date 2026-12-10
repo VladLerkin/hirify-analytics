@@ -160,6 +160,27 @@ interface AppStrings {
     val openSource: String
     val openSourceDesc: String
     val contactUs: String
+
+    // App Updates
+    val checkForUpdates: String
+    val checkingUpdates: String
+    val updateAvailable: String
+    val updateToVersion: String
+    val installVersion: String
+    val downloading: String
+    val downloadingProgress: String
+    val upToDate: String
+    val currentVersionLabel: String
+    val newVersionLabel: String
+    val fileLabel: String
+    val mbUnit: String
+    val later: String
+    val installMacDmg: String
+    val installWindowsMsi: String
+    val installLinuxDeb: String
+    val installAndroidApk: String
+    val updateCheckError: String
+    val updateInstallError: String
 }
 
 object EnStrings : AppStrings {
@@ -313,6 +334,26 @@ object EnStrings : AppStrings {
     override val openSource = "Open Source Components"
     override val openSourceDesc = "This software uses open source components. See the repository for details."
     override val contactUs = "Contact Us"
+
+    override val checkForUpdates = "Check for updates"
+    override val checkingUpdates = "Checking..."
+    override val updateAvailable = "Update available"
+    override val updateToVersion = "Update to v"
+    override val installVersion = "Install v"
+    override val downloading = "Downloading"
+    override val downloadingProgress = "Downloading:"
+    override val upToDate = "You have the latest version"
+    override val currentVersionLabel = "Current version:"
+    override val newVersionLabel = "New:"
+    override val fileLabel = "File:"
+    override val mbUnit = "MB"
+    override val later = "Later"
+    override val installMacDmg = "Download & open .dmg"
+    override val installWindowsMsi = "Download & install"
+    override val installLinuxDeb = "Download .deb"
+    override val installAndroidApk = "Download & install"
+    override val updateCheckError = "Failed to check for updates"
+    override val updateInstallError = "Failed to install update"
 }
 
 object RuStrings : AppStrings {
@@ -466,6 +507,26 @@ object RuStrings : AppStrings {
     override val openSource = "Открытое ПО"
     override val openSourceDesc = "В этом ПО используются компоненты с открытым исходным кодом. Подробности см. в репозитории."
     override val contactUs = "Свяжитесь с нами"
+
+    override val checkForUpdates = "Проверить обновления"
+    override val checkingUpdates = "Проверка..."
+    override val updateAvailable = "Доступно обновление"
+    override val updateToVersion = "Обновить до v"
+    override val installVersion = "Установить v"
+    override val downloading = "Загрузка"
+    override val downloadingProgress = "Скачивание:"
+    override val upToDate = "Установлена последняя версия"
+    override val currentVersionLabel = "Текущая версия:"
+    override val newVersionLabel = "Новая:"
+    override val fileLabel = "Файл:"
+    override val mbUnit = "МБ"
+    override val later = "Позже"
+    override val installMacDmg = "Скачать и открыть .dmg"
+    override val installWindowsMsi = "Скачать и установить"
+    override val installLinuxDeb = "Скачать .deb"
+    override val installAndroidApk = "Скачать и установить"
+    override val updateCheckError = "Ошибка проверки обновлений"
+    override val updateInstallError = "Ошибка установки обновления"
 }
 
 val LocalAppStrings = staticCompositionLocalOf<AppStrings> { EnStrings }
