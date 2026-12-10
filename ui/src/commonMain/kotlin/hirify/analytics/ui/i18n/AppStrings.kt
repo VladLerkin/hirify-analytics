@@ -351,7 +351,7 @@ object EnStrings : AppStrings {
     override val installMacDmg = "Download & open .dmg"
     override val installWindowsMsi = "Download & install"
     override val installLinuxDeb = "Download .deb"
-    override val installAndroidApk = "Download & install"
+    override val installAndroidApk = "Download in browser"
     override val updateCheckError = "Failed to check for updates"
     override val updateInstallError = "Failed to install update"
 }
@@ -524,7 +524,7 @@ object RuStrings : AppStrings {
     override val installMacDmg = "Скачать и открыть .dmg"
     override val installWindowsMsi = "Скачать и установить"
     override val installLinuxDeb = "Скачать .deb"
-    override val installAndroidApk = "Скачать и установить"
+    override val installAndroidApk = "Скачать в браузере"
     override val updateCheckError = "Ошибка проверки обновлений"
     override val updateInstallError = "Ошибка установки обновления"
 }
