@@ -4,10 +4,13 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.CloudDownload
+import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -25,6 +28,7 @@ class AboutScreen : Screen {
         val strings = LocalAppStrings.current
         val updateController = LocalAppUpdateController.current
         val updateState = updateController.state
+        val uriHandler = LocalUriHandler.current
 
         Scaffold(
             topBar = {
@@ -128,6 +132,19 @@ class AboutScreen : Screen {
                     text = "${strings.author}domfindus@gmail.com",
                     fontSize = 16.sp
                 )
+
+                OutlinedButton(
+                    onClick = { uriHandler.openUri(DONATION_URL) }
+                ) {
+                    Icon(
+                        Icons.Default.Favorite,
+                        contentDescription = null,
+                        modifier = Modifier.size(18.dp),
+                        tint = Color(0xFFF57507)
+                    )
+                    Spacer(Modifier.width(8.dp))
+                    Text(strings.supportProject)
+                }
             }
         }
     }

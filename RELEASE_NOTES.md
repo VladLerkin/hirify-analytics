@@ -1,5 +1,9 @@
 # Hirify Analytics Release Notes
 
+## v1.0.61 (December 2026)
+* **Support the Project:** Added a localized (EN/RU) "Support the Project" button linking to DonationAlerts (opened in the system browser) in `AboutDialog` and `AboutScreen`, and added a DonationAlerts badge and section to `README.md`.
+* **Maintenance:** Added `README.md` version sync check to the `check-updates` skill.
+
 ## v1.0.60 (December 2026)
 * **Android Update UX & Play Protect Compatibility:** Removed `REQUEST_INSTALL_PACKAGES` and `FileProvider` from the Android app to avoid Play Protect warnings on sideloaded APKs. Android update checking, top-bar badge, and release notes dialog remain intact, while tapping "Download in browser" now opens the `.apk` download link in the system browser.
 

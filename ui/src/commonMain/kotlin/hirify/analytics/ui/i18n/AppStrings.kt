@@ -101,6 +101,7 @@ interface AppStrings {
     val sourceCodeAvailableOn: String
     val author: String
     val feedbackEmail: String
+    val supportProject: String
     
     // Settings Screen
     val aiSettingsTitle: String
@@ -278,6 +279,7 @@ object EnStrings : AppStrings {
     override val sourceCodeAvailableOn = "The source code is available on "
     override val author = "Author: "
     override val feedbackEmail = "Please send all comments and feedback to the email above."
+    override val supportProject = "Support the Project"
     
     override val aiSettingsTitle = "AI Settings"
     override val save = "Save"
@@ -451,6 +453,7 @@ object RuStrings : AppStrings {
     override val sourceCodeAvailableOn = "Исходный код доступен на "
     override val author = "Автор: "
     override val feedbackEmail = "Пожалуйста, отправляйте все комментарии и отзывы на указанный выше email."
+    override val supportProject = "Поддержать проект"
     
     override val aiSettingsTitle = "Настройки ИИ"
     override val save = "Сохранить"
