@@ -1,5 +1,8 @@
 # Hirify Analytics Release Notes
 
+## v1.0.62 (December 2026)
+* **Dependency Updates:** Updated Ktor to `3.6.3`.
+
 ## v1.0.61 (December 2026)
 * **Support the Project:** Added a localized (EN/RU) "Support the Project" button linking to DonationAlerts (opened in the system browser) in `AboutDialog` and `AboutScreen`, and added a DonationAlerts badge and section to `README.md`.
 * **Maintenance:** Added `README.md` version sync check to the `check-updates` skill.
