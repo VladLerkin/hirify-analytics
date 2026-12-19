@@ -1,5 +1,8 @@
 # Hirify Analytics Release Notes
 
+## v1.0.64 (December 2026)
+* **CI & Release Reliability:** Pinned GitHub Actions macOS runners (Desktop DMG & iOS builds) from `macos-latest` to `macos-15` in `.github/workflows/ci.yml` and `.github/workflows/release.yml` to avoid runner queue starvation.
+
 ## v1.0.63 (December 2026)
 * **Dependency Updates:** Updated `androidx.activity:activity-compose` to `1.13.1`.
 
