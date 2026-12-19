@@ -1,5 +1,8 @@
 # Hirify Analytics Release Notes
 
+## v1.0.63 (December 2026)
+* **Dependency Updates:** Updated `androidx.activity:activity-compose` to `1.13.1`.
+
 ## v1.0.62 (December 2026)
 * **Dependency Updates:** Updated Ktor to `3.6.3`.
 
