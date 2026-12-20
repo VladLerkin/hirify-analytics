@@ -100,12 +100,16 @@ class MainViewModel(
     }
 
     fun addSeries() {
-        if (state.value.seriesList.size >= 5) return
+        if (state.value.seriesList.size >= MAX_SERIES) return
         state.update { state ->
             val newList = state.seriesList + ChartSeries(filter = VacancyFilter())
             state.copy(seriesList = newList, activeSeriesIndex = newList.lastIndex)
         }
         loadDataForSeries(state.value.seriesList.lastIndex)
+    }
+
+    companion object {
+        const val MAX_SERIES = 7
     }
 
     fun removeSeries(index: Int) {

@@ -23,7 +23,9 @@ val chartColors = listOf(
     Color(0xFFE91E63), // Pink
     Color(0xFF4CAF50), // Green
     Color(0xFFFF9800), // Orange
-    Color(0xFF9C27B0)  // Purple
+    Color(0xFF9C27B0), // Purple
+    Color(0xFF00ACC1), // Cyan
+    Color(0xFF795548)  // Brown
 )
 
 private data class SeriesBuckets(val series: ChartSeries, val originalIndex: Int, val buckets: Map<String, Int>)

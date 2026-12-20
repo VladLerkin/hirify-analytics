@@ -10,7 +10,7 @@
 ## ✨ Features
 
 - 📊 **Interactive Analytics Dashboards** — Visualize real-time job market data and HR metrics with configurable time ranges (2, 3, 6, 12 months, or All Time).
-- 📈 **Multiple Chart Series** — Compare up to 5 different job market queries simultaneously (Google Trends style).
+- 📈 **Multiple Chart Series** — Compare up to 7 different job market queries simultaneously (Google Trends style).
 - 🔍 **Deep Vacancy Filtering** — Filter by specializations, skills (AND/OR), grades, work format, remote type, countries, geo-regions, title keywords, company type, employment type, language, and sources.
 - 🎤 **Voice Input (AI)** — Dictate your filters by voice using cloud (OpenAI Whisper, Google Speech-to-Text) or offline (Sherpa-ONNX) speech recognition paired with cloud (OpenAI, Google Gemini) or local (Ollama, on-device Llamatik) LLMs.
 - 🎨 **Modern UI** — Built with Compose Multiplatform with English and Russian localization.
@@ -63,7 +63,7 @@ If you want to configure filters by speaking out loud (**Voice Dictation** / `Г
 
 ### 4. Build & Compare Charts
 - Select filters in the left sidebar (specializations, skills with `AND`/`OR`, grade, work format, region, etc.) — or click **Voice Dictation** (`Голосовой ввод`) to fill them by voice.
-- Click **`+`** above the chart to add up to 5 comparison tabs and view trends side by side.
+- Click **`+`** above the chart to add up to 7 comparison tabs and view trends side by side.
 - Switch chart time ranges above the graph, or click **Open in browser** (↗) to view matching vacancies directly on Hirify.
 
 ## 💻 Building from Source (For Developers)

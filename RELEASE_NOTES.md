@@ -1,5 +1,8 @@
 # Hirify Analytics Release Notes
 
+## v1.0.65 (December 2026)
+* **Expanded Chart Comparison:** Increased the maximum number of simultaneously compared chart series from 5 to 7 (`MainViewModel.MAX_SERIES`) and added two distinct colors (Cyan `#00ACC1` and Brown `#795548`) to the chart palette.
+
 ## v1.0.64 (December 2026)
 * **CI & Release Reliability:** Pinned GitHub Actions macOS runners (Desktop DMG & iOS builds) from `macos-latest` to `macos-15` in `.github/workflows/ci.yml` and `.github/workflows/release.yml` to avoid runner queue starvation.
 

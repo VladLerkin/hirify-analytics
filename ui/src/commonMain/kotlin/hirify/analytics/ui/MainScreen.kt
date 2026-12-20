@@ -249,7 +249,7 @@ fun MainScreen() {
                             }
                         }
                         
-                        if (state.seriesList.size < 5) {
+                        if (state.seriesList.size < MainViewModel.MAX_SERIES) {
                             IconButton(
                                 onClick = { viewModel.addSeries() }, 
                                 modifier = Modifier.padding(4.dp).size(if (PlatformEnv.isDesktop) 40.dp else 32.dp)
